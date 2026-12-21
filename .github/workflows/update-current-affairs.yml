@@ -1,0 +1,25 @@
+name: Update Bihar Current Affairs
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node scripts/update_current_affairs.mjs
+      - run: |
+          git config user.name "BPSC Saarthi Bot"
+          git config user.email "bot@bpscsaarthi.local"
+          git add data/current_affairs.json
+          git diff --staged --quiet || git commit -m "chore: daily Bihar current affairs update"
+          git push
