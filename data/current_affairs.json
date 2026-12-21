@@ -1,1 +1,25 @@
-
+[
+  {
+    "id": "ca_seed_1",
+    "category": "bihar",
+    "date": "2026-12-21",
+    "title": {
+      "en": "Bihar Saat Nishchay-2 & Patna Metro Corridor Progress Review",
+      "hi": "बिहार सात निश्चय-2 एवं पटना मेट्रो कॉरिडोर प्रगति समीक्षा"
+    },
+    "summary": {
+      "en": "Initial Bihar current affairs seed entry. Once connected to GitHub Actions, this feed refreshes automatically every morning at 6:00 AM IST from Bihar & PIB RSS feeds.",
+      "hi": "प्रारंभिक बिहार करंट अफेयर्स प्रविष्टि। गिटहब एक्शन से जुड़ने पर यह फ़ीड प्रतिदिन सुबह 6 बजे अपने आप अपडेट होगी।"
+    },
+    "points": {
+      "en": [
+        "Auto-grouped into Daily, Weekly & Monthly digests",
+        "Pulls Bihar-specific news & official PIB releases"
+      ],
+      "hi": [
+        "दैनिक, साप्ताहिक एवं मासिक सूचियों में स्वतः वर्गीकृत",
+        "बिहार समाचार एवं आधिकारिक PIB विज्ञप्तियों से अपडेट"
+      ]
+    }
+  }
+]
