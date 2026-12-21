@@ -144,38 +144,12 @@
     },
     "points": {
       "en": [
-        "Source: The New Indian Express, The Federal",
+        "Source: The New Indian Express, The Federal, The Week",
         "Date: 2026-12-18",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: The New Indian Express, The Federal",
-        "दिनांक: 2026-12-18",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
-    "id": "ca_fe129a133b",
-    "category": "schemes",
-    "date": "2026-12-18",
-    "source": "The Week",
-    "title": {
-      "en": "Nishant Kumar to be new Bihar CM? Deputy CM Yadav signals leadership transition to new generation",
-      "hi": "Nishant Kumar to be new Bihar CM? Deputy CM Yadav signals leadership transition to new generation"
-    },
-    "summary": {
-      "en": "Reported by The Week. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The Week. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: The Week",
-        "Date: 2026-12-18",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: The Week",
+        "स्रोत: The New Indian Express, The Federal, The Week",
         "दिनांक: 2026-12-18",
         "श्रेणी: SCHEMES"
       ]
@@ -742,64 +716,38 @@
     },
     "points": {
       "en": [
-        "Source: Drishti IAS",
+        "Source: Drishti IAS, Vision IAS, PM India",
         "Date: 2026-05-07",
         "Category: NATIONAL"
       ],
       "hi": [
-        "स्रोत: Drishti IAS",
+        "स्रोत: Drishti IAS, Vision IAS, PM India",
         "दिनांक: 2026-05-07",
         "श्रेणी: NATIONAL"
       ]
     }
   },
   {
-    "id": "ca_2388da123b",
-    "category": "national",
-    "date": "2026-05-06",
-    "source": "Vision IAS",
-    "title": {
-      "en": "Union Cabinet approved the Supreme Court (Number of Judges) Amendment Bill, 2026",
-      "hi": "Union Cabinet approved the Supreme Court (Number of Judges) Amendment Bill, 2026"
-    },
-    "summary": {
-      "en": "Reported by Vision IAS. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by Vision IAS. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: Vision IAS, ThePrint",
-        "Date: 2026-05-06",
-        "Category: NATIONAL"
-      ],
-      "hi": [
-        "स्रोत: Vision IAS, ThePrint",
-        "दिनांक: 2026-05-06",
-        "श्रेणी: NATIONAL"
-      ]
-    }
-  },
-  {
-    "id": "ca_99c4143af7",
+    "id": "ca_2baeb38d40",
     "category": "national",
     "date": "2026-05-05",
-    "source": "PM India",
+    "source": "ThePrint",
     "title": {
-      "en": "Cabinet approves increase in the Judge strength of the Supreme Court of India by Four to 37 from 33",
-      "hi": "Cabinet approves increase in the Judge strength of the Supreme Court of India by Four to 37 from 33"
+      "en": "From 33 to 38 judges—Union Cabinet approves plan to increase seats on Supreme Court",
+      "hi": "From 33 to 38 judges—Union Cabinet approves plan to increase seats on Supreme Court"
     },
     "summary": {
-      "en": "Reported by PM India. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by PM India. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by ThePrint. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ThePrint. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: PM India",
+        "Source: ThePrint",
         "Date: 2026-05-05",
         "Category: NATIONAL"
       ],
       "hi": [
-        "स्रोत: PM India",
+        "स्रोत: ThePrint",
         "दिनांक: 2026-05-05",
         "श्रेणी: NATIONAL"
       ]
