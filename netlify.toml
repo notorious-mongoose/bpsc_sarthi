@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/data/questions.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/data/current_affairs.json"
+  [headers.values]
+    Cache-Control = "public, max-age=1800, stale-while-revalidate=3600"
