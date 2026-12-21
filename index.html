@@ -328,7 +328,7 @@ const I18N = {
     solutionReview: "Solution Review",
     retakeTest: "Retake Test",
     backToTests: "Back to Test Series",
-    monthlyPdf: "Print / Save Monthly Revision PDF",
+    monthlyPdf: "Print / Save Revision PDF",
     caQuizTitle: "Daily Current Affairs Quick Quiz",
     modelAnswer: "View Model Answer",
     hideModelAnswer: "Hide Model Answer",
@@ -389,7 +389,7 @@ const I18N = {
     solutionReview: "उत्तर व्याख्या समीक्षा",
     retakeTest: "पुनः प्रयास करें",
     backToTests: "टेस्ट सीरीज़ पर लौटें",
-    monthlyPdf: "मासिक रिवीजन PDF प्रिंट / सेव करें",
+    monthlyPdf: "रिवीजन PDF प्रिंट / सेव करें",
     caQuizTitle: "दैनिक करंट अफेयर्स क्विज़",
     modelAnswer: "मॉडल उत्तर देखें",
     hideModelAnswer: "मॉडल उत्तर छिपाएँ",
@@ -676,7 +676,10 @@ const state = {
   practiceFilter: { subject: 'all', difficulty: 'all', source: 'all', pyqYear: 'all', search: '' },
   practiceIndex: 0,
   caCategory: 'all',
-  caPeriod: 'all', // all | daily | weekly | monthly
+  caPeriod: 'all', // all | daily | weekly | monthly | yearly
+  caAnchor: null, // 'YYYY-MM-DD' — any date inside the selected day/week/month/year
+  caPickerOpen: false,
+  caPickerCursor: null, // 'YYYY-MM-DD' — what the open calendar is showing
   mainsTab: 'daily', // daily | bihar | essay
   mainsActiveId: 'mains_1',
   mainsShowModel: false,
@@ -833,6 +836,7 @@ function destroyCharts() {
 function render() {
   destroyCharts();
   applyThemeAndHeader();
+  if (state.view !== 'currentAffairs') state.caPickerOpen = false;
 
   const main = document.getElementById('app-main');
   if (state.view === 'dashboard') main.innerHTML = renderDashboard();
@@ -1846,6 +1850,187 @@ function renderTestResult() {
   `;
 }
 
+// ---------------- CURRENT AFFAIRS CALENDAR HELPERS ----------------
+// All dates are 'YYYY-MM-DD' strings in the reader's local time; weeks run Monday → Sunday.
+const CA_MONTHS = {
+  en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  hi: ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर']
+};
+const CA_WEEKDAYS = {
+  en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+  hi: ['सोम', 'मंगल', 'बुध', 'गुरु', 'शुक्र', 'शनि', 'रवि']
+};
+let caLastShown = { list: [], label: '' };
+
+function caYmd(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function caParse(s) {
+  const [y, m, d] = String(s || '').split('-').map(Number);
+  return new Date(y || 1970, (m || 1) - 1, d || 1);
+}
+function caToday() { return caYmd(new Date()); }
+function caAddDays(s, n) { const d = caParse(s); d.setDate(d.getDate() + n); return caYmd(d); }
+function caWeekStart(s) { const d = caParse(s); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return caYmd(d); }
+function caMonthName(idx, short) {
+  const name = CA_MONTHS[state.lang === 'en' ? 'en' : 'hi'][idx];
+  return short && state.lang === 'en' ? name.slice(0, 3) : name;
+}
+function caFmtDate(s, opts = {}) {
+  const d = caParse(s);
+  return `${d.getDate()} ${caMonthName(d.getMonth(), opts.short)}${opts.noYear ? '' : ' ' + d.getFullYear()}`;
+}
+function caMonthYearLabel(s) {
+  const d = caParse(s);
+  return `${caMonthName(d.getMonth())} ${d.getFullYear()}`;
+}
+// Inclusive [start, end] date strings of the period containing `anchor`; null = no date filter
+function caRange(period, anchor) {
+  const d = caParse(anchor);
+  const y = d.getFullYear(), m = d.getMonth();
+  if (period === 'daily') return [anchor, anchor];
+  if (period === 'weekly') { const st = caWeekStart(anchor); return [st, caAddDays(st, 6)]; }
+  if (period === 'monthly') return [caYmd(new Date(y, m, 1)), caYmd(new Date(y, m + 1, 0))];
+  if (period === 'yearly') return [`${y}-01-01`, `${y}-12-31`];
+  return null;
+}
+function caShift(period, anchor, dir) {
+  const d = caParse(anchor);
+  if (period === 'daily') return caAddDays(anchor, dir);
+  if (period === 'weekly') return caAddDays(caWeekStart(anchor), 7 * dir);
+  if (period === 'monthly') return caYmd(new Date(d.getFullYear(), d.getMonth() + dir, 1));
+  if (period === 'yearly') return caYmd(new Date(d.getFullYear() + dir, 0, 1));
+  return anchor;
+}
+function caPeriodLabel(period, anchor) {
+  const r = caRange(period, anchor);
+  if (!r) return '';
+  if (period === 'daily') {
+    const label = caFmtDate(anchor);
+    return anchor === caToday() ? `${state.lang === 'en' ? 'Today' : 'आज'} · ${label}` : label;
+  }
+  if (period === 'weekly') {
+    const a = caParse(r[0]), b = caParse(r[1]);
+    if (a.getFullYear() !== b.getFullYear()) return `${caFmtDate(r[0], { short: true })} – ${caFmtDate(r[1], { short: true })}`;
+    if (a.getMonth() !== b.getMonth()) return `${caFmtDate(r[0], { short: true, noYear: true })} – ${caFmtDate(r[1], { short: true })}`;
+    return `${a.getDate()} – ${caFmtDate(r[1], { short: true })}`;
+  }
+  if (period === 'monthly') return caMonthYearLabel(anchor);
+  return String(caParse(anchor).getFullYear());
+}
+
+// Calendar popover: days (daily / weekly), months (monthly) or years (yearly).
+// `dated` = entries (already category-filtered) with valid dates, used for the "has news" markers.
+function renderCaPicker(dated) {
+  const en = state.lang === 'en';
+  const period = state.caPeriod;
+  const today = caToday();
+  const cursor = caParse(state.caPickerCursor || state.caAnchor);
+  const cy = cursor.getFullYear(), cm = cursor.getMonth();
+  const counts = {};
+  dated.forEach(a => {
+    [a.date, a.date.slice(0, 7), a.date.slice(0, 4)].forEach(k => { counts[k] = (counts[k] || 0) + 1; });
+  });
+  const sel = caRange(period, state.caAnchor);
+  const dot = n => n ? `<span class="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-1 h-1 rounded-full bg-[#E50914]"></span>` : '';
+  const headBtn = 'w-7 h-7 inline-flex items-center justify-center rounded text-slate-600 dark:text-[#A3A3A3] hover:bg-slate-100 dark:hover:bg-[#222222] disabled:opacity-30 disabled:pointer-events-none';
+
+  let title = '', body = '', nextDisabled = false;
+
+  if (period === 'daily' || period === 'weekly') {
+    title = `${caMonthName(cm)} ${cy}`;
+    nextDisabled = caYmd(new Date(cy, cm + 1, 1)) > today;
+    const first = caWeekStart(caYmd(new Date(cy, cm, 1)));
+    const rows = [];
+    for (let w = 0; w < 6; w++) {
+      const ws = caAddDays(first, w * 7);
+      if (w >= 4 && caParse(ws).getMonth() !== cm) break;
+      const weekSelected = period === 'weekly' && ws === sel[0];
+      const weekFuture = ws > today;
+      const cells = [];
+      for (let i = 0; i < 7; i++) {
+        const ds = caAddDays(ws, i);
+        const d = caParse(ds);
+        const inMonth = d.getMonth() === cm;
+        const future = ds > today;
+        const n = counts[ds] || 0;
+        const isSel = period === 'daily' ? ds === state.caAnchor : weekSelected;
+        const isToday = ds === today;
+        let cls = 'relative h-9 text-xs tabular-nums transition ';
+        if (period === 'daily') {
+          cls += 'rounded ';
+          cls += isSel ? 'bg-[#E50914] text-white font-bold ' : (future ? 'text-slate-300 dark:text-[#3A3A3A] cursor-not-allowed ' : 'hover:bg-slate-100 dark:hover:bg-[#222222] ');
+        } else {
+          cls += isSel ? 'text-white font-semibold ' : '';
+          if (future && !isSel) cls += 'text-slate-300 dark:text-[#3A3A3A] ';
+        }
+        if (!isSel && !future) cls += inMonth ? 'text-slate-800 dark:text-[#E5E5E5] ' : 'text-slate-400 dark:text-[#5C5C5C] ';
+        if (isToday && !isSel) cls += 'font-bold ring-1 ring-inset ring-[#E50914]/60 rounded ';
+        const titleAttr = `${caFmtDate(ds)}${n ? ` · ${n} ${en ? (n === 1 ? 'update' : 'updates') : 'समाचार'}` : ''}`;
+        if (period === 'daily') {
+          cells.push(`<button type="button" ${future ? 'disabled' : `data-ca-pick="${ds}"`} class="${cls}" title="${escapeHtml(titleAttr)}">${d.getDate()}${dot(n && !isSel)}</button>`);
+        } else {
+          cells.push(`<span class="${cls} flex items-center justify-center" title="${escapeHtml(titleAttr)}">${d.getDate()}${dot(n && !isSel)}</span>`);
+        }
+      }
+      if (period === 'weekly') {
+        const wCount = Array.from({ length: 7 }, (_, i) => counts[caAddDays(ws, i)] || 0).reduce((x, y) => x + y, 0);
+        rows.push(`<button type="button" ${weekFuture ? 'disabled' : `data-ca-pick="${ws}"`} title="${escapeHtml(caPeriodLabel('weekly', ws))}${wCount ? ` · ${wCount} ${en ? 'updates' : 'समाचार'}` : ''}" class="w-full grid grid-cols-7 rounded transition ${weekSelected ? 'bg-[#E50914]' : weekFuture ? 'cursor-not-allowed' : 'hover:bg-slate-100 dark:hover:bg-[#222222]'}">${cells.join('')}</button>`);
+      } else {
+        rows.push(`<div class="grid grid-cols-7 gap-0.5">${cells.join('')}</div>`);
+      }
+    }
+    body = `
+      <div class="grid grid-cols-7 mb-1">
+        ${CA_WEEKDAYS[en ? 'en' : 'hi'].map(w => `<span class="text-center text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-[#8C8C8C] py-1">${en ? w.slice(0, 2) : w}</span>`).join('')}
+      </div>
+      <div class="space-y-0.5">${rows.join('')}</div>
+    `;
+  } else if (period === 'monthly') {
+    title = String(cy);
+    nextDisabled = `${cy + 1}-01-01` > today;
+    body = `<div class="grid grid-cols-3 gap-1.5">${CA_MONTHS.en.map((_, mi) => {
+      const key = `${cy}-${String(mi + 1).padStart(2, '0')}`;
+      const ds = `${key}-01`;
+      const future = ds > today;
+      const isSel = sel[0] === ds;
+      const n = counts[key] || 0;
+      return `<button type="button" ${future ? 'disabled' : `data-ca-pick="${ds}"`} class="relative py-2.5 rounded text-xs font-medium transition ${
+        isSel ? 'bg-[#E50914] text-white font-semibold' : future ? 'text-slate-300 dark:text-[#3A3A3A] cursor-not-allowed' : 'text-slate-800 dark:text-[#E5E5E5] hover:bg-slate-100 dark:hover:bg-[#222222]'
+      }" title="${n} ${en ? 'updates' : 'समाचार'}">${caMonthName(mi, true)}${n && !isSel ? `<span class="block text-[10px] font-normal text-[#E50914] tabular-nums">${n}</span>` : `<span class="block text-[10px] font-normal opacity-70 tabular-nums">${n ? n : '&nbsp;'}</span>`}</button>`;
+    }).join('')}</div>`;
+  } else {
+    const start = Math.floor(cy / 12) * 12;
+    title = `${start} – ${start + 11}`;
+    nextDisabled = `${start + 12}-01-01` > today;
+    body = `<div class="grid grid-cols-3 gap-1.5">${Array.from({ length: 12 }, (_, i) => start + i).map(yr => {
+      const ds = `${yr}-01-01`;
+      const future = ds > today;
+      const isSel = sel[0] === ds;
+      const n = counts[String(yr)] || 0;
+      return `<button type="button" ${future ? 'disabled' : `data-ca-pick="${ds}"`} class="relative py-2.5 rounded text-xs font-medium tabular-nums transition ${
+        isSel ? 'bg-[#E50914] text-white font-semibold' : future ? 'text-slate-300 dark:text-[#3A3A3A] cursor-not-allowed' : 'text-slate-800 dark:text-[#E5E5E5] hover:bg-slate-100 dark:hover:bg-[#222222]'
+      }">${yr}<span class="block text-[10px] font-normal ${isSel ? 'opacity-80' : 'text-[#E50914]'}">${n ? n : '&nbsp;'}</span></button>`;
+    }).join('')}</div>`;
+  }
+
+  const jumpText = { daily: en ? 'Today' : 'आज', weekly: en ? 'This week' : 'इस सप्ताह', monthly: en ? 'This month' : 'इस माह', yearly: en ? 'This year' : 'इस वर्ष' }[period];
+  return `
+    <div role="dialog" aria-label="${en ? 'Choose period' : 'अवधि चुनें'}" class="absolute z-30 left-0 top-full mt-2 w-[17.5rem] surface-panel rounded-md shadow-xl p-3">
+      <div class="flex items-center justify-between mb-2">
+        <button type="button" data-ca-cursor-step="-1" class="${headBtn}" aria-label="${en ? 'Previous' : 'पिछला'}"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+        <span class="text-sm font-semibold text-slate-900 dark:text-white tabular-nums">${escapeHtml(title)}</span>
+        <button type="button" data-ca-cursor-step="1" ${nextDisabled ? 'disabled' : ''} class="${headBtn}" aria-label="${en ? 'Next' : 'अगला'}"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+      </div>
+      ${body}
+      <div class="flex items-center justify-between mt-3 pt-2 border-t border-slate-100 dark:border-[#242424] text-[11px]">
+        <span class="inline-flex items-center gap-1.5 text-slate-500 dark:text-[#8C8C8C]"><span class="w-1.5 h-1.5 rounded-full bg-[#E50914]"></span>${en ? 'Has news' : 'समाचार उपलब्ध'}</span>
+        <button type="button" data-ca-jump="today" class="font-semibold text-[#E50914] hover:underline">${jumpText}</button>
+      </div>
+    </div>
+  `;
+}
+
 // ---------------- DAILY CURRENT AFFAIRS VIEW ----------------
 function renderCurrentAffairs() {
   const cats = [
@@ -1859,30 +2044,59 @@ function renderCurrentAffairs() {
     { id: 'daily', label: state.lang === 'en' ? 'Daily' : 'दैनिक' },
     { id: 'weekly', label: state.lang === 'en' ? 'Weekly' : 'साप्ताहिक' },
     { id: 'monthly', label: state.lang === 'en' ? 'Monthly' : 'मासिक' },
+    { id: 'yearly', label: state.lang === 'en' ? 'Yearly' : 'वार्षिक' },
     { id: 'all', label: state.lang === 'en' ? 'All Archive' : 'संपूर्ण' }
   ];
 
   const sortedAll = [...state.currentAffairs].sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
-  const anchorTime = sortedAll.length && sortedAll[0].date ? new Date(sortedAll[0].date + 'T00:00:00Z').getTime() : Date.now();
-
   const byCat = sortedAll.filter(a => state.caCategory === 'all' || a.category === state.caCategory);
-  const articles = byCat.filter(a => {
-    if (state.caPeriod === 'all' || !a.date) return true;
-    const tMs = new Date(a.date + 'T00:00:00Z').getTime();
-    if (isNaN(tMs)) return true;
-    const diffDays = (anchorTime - tMs) / 86400000;
-    if (state.caPeriod === 'daily') return diffDays <= 2;
-    if (state.caPeriod === 'weekly') return diffDays <= 7;
-    if (state.caPeriod === 'monthly') return diffDays <= 365;
-    return true;
-  });
+  const isDated = a => /^\d{4}-\d{2}-\d{2}$/.test(String(a.date || ''));
 
-  function formatMonthHeading(dateStr) {
-    if (!dateStr || dateStr.length < 7) return 'General Archive';
-    const [yr, mo] = dateStr.slice(0, 7).split('-');
-    const names = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-    const mIdx = Math.max(0, Math.min(11, Number(mo) - 1));
-    return `${names[mIdx]} ${yr}`;
+  if (!state.caAnchor) state.caAnchor = caToday();
+  const range = caRange(state.caPeriod, state.caAnchor);
+  const articles = range
+    ? byCat.filter(a => isDated(a) && a.date >= range[0] && a.date <= range[1])
+    : byCat;
+  const periodLabel = caPeriodLabel(state.caPeriod, state.caAnchor);
+  caLastShown = { list: articles, label: range ? periodLabel : (state.lang === 'en' ? 'All Archive' : 'संपूर्ण संग्रह') };
+
+  // Calendar picker + navigation toolbar (hidden for "All Archive")
+  let pickerHtml = '';
+  if (range) {
+    const today = caToday();
+    const nextDisabled = caRange(state.caPeriod, caShift(state.caPeriod, state.caAnchor, 1))[0] > today;
+    const isCurrent = range[0] <= today && today <= range[1];
+    const jumpLabel = {
+      daily: state.lang === 'en' ? 'Today' : 'आज',
+      weekly: state.lang === 'en' ? 'This Week' : 'इस सप्ताह',
+      monthly: state.lang === 'en' ? 'This Month' : 'इस माह',
+      yearly: state.lang === 'en' ? 'This Year' : 'इस वर्ष'
+    }[state.caPeriod];
+    const pickHint = {
+      daily: state.lang === 'en' ? 'Pick a date' : 'तिथि चुनें',
+      weekly: state.lang === 'en' ? 'Pick a week' : 'सप्ताह चुनें',
+      monthly: state.lang === 'en' ? 'Pick a month' : 'माह चुनें',
+      yearly: state.lang === 'en' ? 'Pick a year' : 'वर्ष चुनें'
+    }[state.caPeriod];
+    const navBtn = 'w-8 h-8 inline-flex items-center justify-center rounded border border-slate-200 dark:border-[#2A2A2A] text-slate-600 dark:text-[#A3A3A3] hover:border-slate-400 dark:hover:border-[#444444] hover:text-slate-900 dark:hover:text-white transition disabled:opacity-30 disabled:pointer-events-none';
+    pickerHtml = `
+      <div class="surface-panel rounded-md px-3 py-2.5 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button data-ca-step="-1" class="${navBtn}" aria-label="${state.lang === 'en' ? 'Previous' : 'पिछला'}"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+          <div class="relative" data-ca-picker>
+            <button id="ca-picker-toggle" aria-haspopup="dialog" aria-expanded="${state.caPickerOpen ? 'true' : 'false'}" class="h-8 px-3 inline-flex items-center gap-2 whitespace-nowrap rounded border text-xs sm:text-sm font-semibold transition ${state.caPickerOpen ? 'border-[#E50914] text-[#E50914] bg-[#E50914]/10' : 'border-slate-200 dark:border-[#2A2A2A] text-slate-900 dark:text-white hover:border-slate-400 dark:hover:border-[#444444]'}" title="${pickHint}">
+              <i data-lucide="calendar-days" class="w-4 h-4"></i>
+              <span class="tabular-nums">${escapeHtml(periodLabel)}</span>
+              <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-60"></i>
+            </button>
+            ${state.caPickerOpen ? renderCaPicker(byCat.filter(isDated)) : ''}
+          </div>
+          <button data-ca-step="1" ${nextDisabled ? 'disabled' : ''} class="${navBtn}" aria-label="${state.lang === 'en' ? 'Next' : 'अगला'}"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+          ${isCurrent ? '' : `<button data-ca-jump="today" class="h-8 px-2.5 whitespace-nowrap rounded text-xs font-semibold text-[#E50914] hover:bg-[#E50914]/10 transition">${jumpLabel}</button>`}
+        </div>
+        <span class="text-xs text-slate-500 dark:text-[#8C8C8C] tabular-nums">${articles.length} ${state.lang === 'en' ? (articles.length === 1 ? 'update' : 'updates') : 'समाचार'}</span>
+      </div>
+    `;
   }
 
   function renderArticleCard(a) {
@@ -1911,19 +2125,21 @@ function renderCurrentAffairs() {
     `;
   }
 
-  let articlesHtml = '';
-  if (!articles.length) {
-    articlesHtml = `<div class="surface-panel rounded-md p-6 text-center text-sm text-slate-500 dark:text-[#8C8C8C]">${state.lang === 'en' ? 'No current affairs entries in this period/category yet.' : 'इस अवधि/श्रेणी में अभी कोई समाचार उपलब्ध नहीं है।'}</div>`;
-  } else if (state.caPeriod === 'monthly') {
+  function formatDayHeading(dateStr) {
+    const d = caParse(dateStr);
+    const wd = CA_WEEKDAYS[state.lang === 'en' ? 'en' : 'hi'][(d.getDay() + 6) % 7];
+    return `${wd}, ${caFmtDate(dateStr)}`;
+  }
+  function renderGroups(keyFn) {
     const groups = {};
     articles.forEach(a => {
-      const k = formatMonthHeading(a.date);
+      const k = keyFn(a);
       (groups[k] = groups[k] || []).push(a);
     });
-    articlesHtml = Object.entries(groups).map(([monthLabel, list]) => `
+    return Object.entries(groups).map(([label, list]) => `
       <div class="space-y-3">
         <div class="flex items-center justify-between border-b border-slate-200 dark:border-[#262626] pb-1.5">
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-[#E5E5E5]">${monthLabel}</h3>
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-slate-700 dark:text-[#E5E5E5]">${escapeHtml(label)}</h3>
           <span class="text-xs text-slate-500 dark:text-[#8C8C8C] tabular-nums">${list.length} ${state.lang === 'en' ? 'updates' : 'समाचार'}</span>
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
@@ -1931,6 +2147,24 @@ function renderCurrentAffairs() {
         </div>
       </div>
     `).join('');
+  }
+
+  let articlesHtml = '';
+  if (!articles.length) {
+    // Offer a jump to the most recent period (before this one) that has news
+    const earlier = range ? byCat.find(a => isDated(a) && a.date < range[0]) : null;
+    const emptyMsg = range
+      ? (state.lang === 'en' ? `No current affairs for ${periodLabel} yet.` : `${periodLabel} के लिए अभी कोई समाचार उपलब्ध नहीं है।`)
+      : (state.lang === 'en' ? 'No current affairs entries in this category yet.' : 'इस श्रेणी में अभी कोई समाचार उपलब्ध नहीं है।');
+    articlesHtml = `
+      <div class="surface-panel rounded-md p-6 text-center space-y-3">
+        <p class="text-sm text-slate-500 dark:text-[#8C8C8C]">${escapeHtml(emptyMsg)}</p>
+        ${earlier ? `<button data-ca-goto="${earlier.date}" class="px-3.5 py-2 rounded text-xs font-semibold bg-[#E50914] hover:bg-[#C11119] text-white transition">${state.lang === 'en' ? 'Show latest available' : 'नवीनतम उपलब्ध देखें'} · ${escapeHtml(caPeriodLabel(state.caPeriod, earlier.date))}</button>` : ''}
+      </div>`;
+  } else if (state.caPeriod === 'weekly' || state.caPeriod === 'monthly') {
+    articlesHtml = renderGroups(a => formatDayHeading(a.date));
+  } else if (state.caPeriod === 'yearly') {
+    articlesHtml = renderGroups(a => caMonthYearLabel(a.date));
   } else {
     articlesHtml = `<div class="grid grid-cols-1 lg:grid-cols-2 gap-4">${articles.map(renderArticleCard).join('')}</div>`;
   }
@@ -1940,7 +2174,7 @@ function renderCurrentAffairs() {
       <div class="surface-panel rounded-md px-4 py-3.5 sm:px-5 flex flex-wrap items-center justify-between gap-3">
         <div>
           <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white">${state.lang === 'en' ? 'Bihar & National Current Affairs' : 'बिहार एवं राष्ट्रीय करंट अफेयर्स'}</h2>
-          <p class="text-xs text-slate-500 dark:text-[#8C8C8C] mt-0.5">${state.lang === 'en' ? 'Organized by Daily, Weekly, and Monthly digests with practice quiz.' : 'दैनिक, साप्ताहिक एवं मासिक सूचियों और अभ्यास क्विज़ के साथ।'}</p>
+          <p class="text-xs text-slate-500 dark:text-[#8C8C8C] mt-0.5">${state.lang === 'en' ? 'Browse by day, week, month or year using the calendar, with a practice quiz.' : 'कैलेंडर से दिन, सप्ताह, माह या वर्ष चुनें — अभ्यास क्विज़ के साथ।'}</p>
         </div>
         <button id="print-monthly-pdf" class="px-3.5 py-2 rounded border border-slate-300 dark:border-[#333333] hover:bg-slate-100 dark:hover:bg-[#222222] text-slate-800 dark:text-[#E5E5E5] font-medium text-xs transition flex items-center gap-2">
           <i data-lucide="printer" class="w-3.5 h-3.5"></i>
@@ -1950,9 +2184,9 @@ function renderCurrentAffairs() {
 
       <!-- Period (Daily / Weekly / Monthly) + Category Filters -->
       <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="inline-flex surface-panel p-1 rounded-md gap-1">
+        <div class="inline-flex max-w-full overflow-x-auto surface-panel p-1 rounded-md gap-1">
           ${periods.map(p => `
-            <button data-ca-period="${p.id}" class="px-3 py-1.5 rounded text-xs font-semibold transition ${
+            <button data-ca-period="${p.id}" class="px-3 py-1.5 whitespace-nowrap rounded text-xs font-semibold transition ${
               state.caPeriod === p.id
                 ? 'bg-[#E50914] text-white'
                 : 'text-slate-600 dark:text-[#A3A3A3] hover:text-slate-900 dark:hover:text-white'
@@ -1970,6 +2204,8 @@ function renderCurrentAffairs() {
           `).join('')}
         </div>
       </div>
+
+      ${pickerHtml}
 
       ${articlesHtml}
 
@@ -2443,7 +2679,59 @@ function attachViewListeners() {
 
   // Current Affairs Listeners
   document.querySelectorAll('[data-ca-period]').forEach(btn => {
-    btn.addEventListener('click', () => { state.caPeriod = btn.getAttribute('data-ca-period'); render(); });
+    btn.addEventListener('click', () => {
+      // Each period opens on the current day / week / month / year
+      state.caPeriod = btn.getAttribute('data-ca-period');
+      state.caAnchor = caToday();
+      state.caPickerOpen = false;
+      render();
+    });
+  });
+  const caPickerToggle = document.getElementById('ca-picker-toggle');
+  if (caPickerToggle) caPickerToggle.addEventListener('click', () => {
+    state.caPickerOpen = !state.caPickerOpen;
+    state.caPickerCursor = state.caAnchor;
+    render();
+  });
+  document.querySelectorAll('[data-ca-step]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.caAnchor = caShift(state.caPeriod, state.caAnchor || caToday(), Number(btn.getAttribute('data-ca-step')));
+      state.caPickerCursor = state.caAnchor;
+      render();
+    });
+  });
+  document.querySelectorAll('[data-ca-cursor-step]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const dir = Number(btn.getAttribute('data-ca-cursor-step'));
+      const c = caParse(state.caPickerCursor || state.caAnchor || caToday());
+      if (state.caPeriod === 'monthly') c.setFullYear(c.getFullYear() + dir, 0, 1);
+      else if (state.caPeriod === 'yearly') c.setFullYear(c.getFullYear() + 12 * dir, 0, 1);
+      else c.setMonth(c.getMonth() + dir, 1);
+      state.caPickerCursor = caYmd(c);
+      render();
+    });
+  });
+  document.querySelectorAll('[data-ca-pick]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.caAnchor = btn.getAttribute('data-ca-pick');
+      state.caPickerOpen = false;
+      render();
+    });
+  });
+  document.querySelectorAll('[data-ca-jump]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.caAnchor = caToday();
+      state.caPickerCursor = state.caAnchor;
+      state.caPickerOpen = false;
+      render();
+    });
+  });
+  document.querySelectorAll('[data-ca-goto]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.caAnchor = btn.getAttribute('data-ca-goto');
+      state.caPickerOpen = false;
+      render();
+    });
   });
   document.querySelectorAll('[data-ca-cat]').forEach(btn => {
     btn.addEventListener('click', () => { state.caCategory = btn.getAttribute('data-ca-cat'); render(); });
@@ -2463,9 +2751,10 @@ function attachViewListeners() {
   if (printPdfBtn) printPdfBtn.addEventListener('click', () => {
     const sheet = document.getElementById('print-sheet');
     sheet.innerHTML = `
-      <h1 style="font-size:22px;font-weight:800;margin-bottom:4px;">BPSC सारथी (BPSC Saarthi) — Monthly Current Affairs Revision PDF</h1>
-      <p style="font-size:12px;color:#555;margin-bottom:18px;">Generated for ${escapeHtml(state.profile.name)} • ${new Date().toISOString().slice(0, 10)}</p>
-      ${state.currentAffairs.map((a, i) => `
+      <h1 style="font-size:22px;font-weight:800;margin-bottom:4px;">BPSC सारथी (BPSC Saarthi) — Current Affairs Revision PDF</h1>
+      <p style="font-size:13px;font-weight:700;margin-bottom:2px;">${escapeHtml(caLastShown.label)} • ${caLastShown.list.length} ${state.lang === 'en' ? 'updates' : 'समाचार'}</p>
+      <p style="font-size:12px;color:#555;margin-bottom:18px;">Generated for ${escapeHtml(state.profile.name)} • ${caToday()}</p>
+      ${caLastShown.list.map((a, i) => `
         <div style="margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #ddd;">
           <div style="font-size:11px;font-weight:700;text-transform:uppercase;color:#1e3a8a;">${a.date} • ${a.category}</div>
           <h2 style="font-size:15px;font-weight:700;margin:4px 0;">${i + 1}. ${escapeHtml(bi(a.title))}</h2>
@@ -2738,6 +3027,16 @@ function initGlobalListeners() {
 
 // Bootstrap App
 initGlobalListeners();
+// Close the current-affairs calendar when clicking outside it or pressing Escape
+document.addEventListener('click', e => {
+  if (!state.caPickerOpen || !document.body.contains(e.target)) return;
+  if (e.target.closest('[data-ca-picker]')) return;
+  state.caPickerOpen = false;
+  render();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && state.caPickerOpen) { state.caPickerOpen = false; render(); }
+});
 document.addEventListener('keydown', e => {
   if (state.view !== 'practice') return;
   const tag = (e.target && e.target.tagName) || '';
