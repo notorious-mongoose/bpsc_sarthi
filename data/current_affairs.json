@@ -1,25 +1,51 @@
 [
   {
-    "id": "ca_8c69ee2707",
-    "category": "schemes",
+    "id": "ca_85a6afc639",
+    "category": "bihar",
     "date": "2026-12-21",
-    "source": "Livemint",
+    "source": "ANI News",
     "title": {
-      "en": "Anil Agarwal unveils Vedanta’s ₹1 lakh cr investment plan in Bihar: Manufacturing hub, mineral exploration and IPL team",
-      "hi": "Anil Agarwal unveils Vedanta’s ₹1 lakh cr investment plan in Bihar: Manufacturing hub, mineral exploration and IPL team"
+      "en": "\"Our workers will welcome whatever Nishant Kumar decides for himself\": Vijay Chaudhary on JDU leader's reports of Deputy CM elevation",
+      "hi": "\"Our workers will welcome whatever Nishant Kumar decides for himself\": Vijay Chaudhary on JDU leader's reports of Deputy CM elevation"
     },
     "summary": {
-      "en": "Reported by Livemint. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by Livemint. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by ANI News. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ANI News. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: Livemint, Swarajya, NDTV Profit, Billionaires.Africa, Moneycontrol.com, Business Standard",
+        "Source: ANI News",
+        "Date: 2026-12-21",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: ANI News",
+        "दिनांक: 2026-12-21",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_050de02c24",
+    "category": "schemes",
+    "date": "2026-12-21",
+    "source": "Swarajya",
+    "title": {
+      "en": "Vedanta To Invest Rs 1 Lakh Crore In Bihar As Anil Agarwal Pitches For State's Own IPL Team",
+      "hi": "Vedanta To Invest Rs 1 Lakh Crore In Bihar As Anil Agarwal Pitches For State's Own IPL Team"
+    },
+    "summary": {
+      "en": "Reported by Swarajya. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Swarajya. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Swarajya, Livemint, NDTV Profit, Moneycontrol.com, Billionaires.Africa",
         "Date: 2026-12-21",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: Livemint, Swarajya, NDTV Profit, Billionaires.Africa, Moneycontrol.com, Business Standard",
+        "स्रोत: Swarajya, Livemint, NDTV Profit, Moneycontrol.com, Billionaires.Africa",
         "दिनांक: 2026-12-21",
         "श्रेणी: SCHEMES"
       ]
@@ -78,27 +104,27 @@
     }
   },
   {
-    "id": "ca_98125c93d3",
+    "id": "ca_71768567aa",
     "category": "schemes",
-    "date": "2026-12-19",
-    "source": "scanx.trade",
+    "date": "2026-12-20",
+    "source": "Business Standard",
     "title": {
-      "en": "NBCC signs MoU with Bihar govt for ₹5,152 Cr Patna projects",
-      "hi": "NBCC signs MoU with Bihar govt for ₹5,152 Cr Patna projects"
+      "en": "Vedanta Group chairman announces ₹1 trillion investment plan for Bihar",
+      "hi": "Vedanta Group chairman announces ₹1 trillion investment plan for Bihar"
     },
     "summary": {
-      "en": "Reported by scanx.trade. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by scanx.trade. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by Business Standard. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Business Standard. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: scanx.trade",
-        "Date: 2026-12-19",
+        "Source: Business Standard",
+        "Date: 2026-12-20",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: scanx.trade",
-        "दिनांक: 2026-12-19",
+        "स्रोत: Business Standard",
+        "दिनांक: 2026-12-20",
         "श्रेणी: SCHEMES"
       ]
     }
@@ -124,6 +150,32 @@
       ],
       "hi": [
         "स्रोत: BW People",
+        "दिनांक: 2026-12-19",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_98125c93d3",
+    "category": "schemes",
+    "date": "2026-12-19",
+    "source": "scanx.trade",
+    "title": {
+      "en": "NBCC signs MoU with Bihar govt for ₹5,152 Cr Patna projects",
+      "hi": "NBCC signs MoU with Bihar govt for ₹5,152 Cr Patna projects"
+    },
+    "summary": {
+      "en": "Reported by scanx.trade. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by scanx.trade. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: scanx.trade",
+        "Date: 2026-12-19",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: scanx.trade",
         "दिनांक: 2026-12-19",
         "श्रेणी: SCHEMES"
       ]
@@ -203,6 +255,32 @@
       "hi": [
         "स्रोत: Central Tibetan Administration",
         "दिनांक: 2026-12-14",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_12466aa8ff",
+    "category": "schemes",
+    "date": "2026-12-11",
+    "source": "ChiniMandi",
+    "title": {
+      "en": "Bihar cabinet approves doubling of state assistance to sugarcane farmers to Rs 20 per quintal",
+      "hi": "Bihar cabinet approves doubling of state assistance to sugarcane farmers to Rs 20 per quintal"
+    },
+    "summary": {
+      "en": "Reported by ChiniMandi. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ChiniMandi. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ChiniMandi",
+        "Date: 2026-12-11",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: ChiniMandi",
+        "दिनांक: 2026-12-11",
         "श्रेणी: SCHEMES"
       ]
     }
@@ -306,6 +384,32 @@
       ],
       "hi": [
         "स्रोत: News On AIR, The Economic Times",
+        "दिनांक: 2026-11-21",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_473a1f70b1",
+    "category": "bihar",
+    "date": "2026-11-21",
+    "source": "ANI News",
+    "title": {
+      "en": "Bihar: PM Modi meets Nitish Kumar at Patna Airport ahead of 'Nitish Setu' inauguration",
+      "hi": "Bihar: PM Modi meets Nitish Kumar at Patna Airport ahead of 'Nitish Setu' inauguration"
+    },
+    "summary": {
+      "en": "Reported by ANI News. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ANI News. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ANI News",
+        "Date: 2026-11-21",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: ANI News",
         "दिनांक: 2026-11-21",
         "श्रेणी: BIHAR"
       ]
