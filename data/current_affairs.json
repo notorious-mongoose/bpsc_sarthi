@@ -1,5 +1,57 @@
 [
   {
+    "id": "ca_46046d41a3",
+    "category": "schemes",
+    "date": "2026-12-24",
+    "source": "DD News",
+    "title": {
+      "en": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali",
+      "hi": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by DD News. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by DD News. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: DD News",
+        "Date: 2026-12-24",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: DD News",
+        "दिनांक: 2026-12-24",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_3be2edfebc",
+    "category": "schemes",
+    "date": "2026-12-24",
+    "source": "Education Times",
+    "title": {
+      "en": "Bihar Student Credit Card Scheme 2026: Get up to ₹4 Lakh for higher education, Check eligibility, books and laptop assistance",
+      "hi": "Bihar Student Credit Card Scheme 2026: Get up to ₹4 Lakh for higher education, Check eligibility, books and laptop assistance"
+    },
+    "summary": {
+      "en": "Reported by Education Times. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Education Times. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Education Times",
+        "Date: 2026-12-24",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: Education Times",
+        "दिनांक: 2026-12-24",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
     "id": "ca_5f55985bb4",
     "category": "schemes",
     "date": "2026-12-23",
@@ -196,12 +248,12 @@
     },
     "points": {
       "en": [
-        "Source: Livemint, Swarajya, Moneycontrol.com, Business Standard, Rediff MoneyWiz",
+        "Source: Livemint, Business Standard",
         "Date: 2026-12-21",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: Livemint, Swarajya, Moneycontrol.com, Business Standard, Rediff MoneyWiz",
+        "स्रोत: Livemint, Business Standard",
         "दिनांक: 2026-12-21",
         "श्रेणी: SCHEMES"
       ]
@@ -482,12 +534,64 @@
     },
     "points": {
       "en": [
-        "Source: ChiniMandi",
+        "Source: ChiniMandi, Indian Masterminds",
         "Date: 2026-12-11",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: ChiniMandi",
+        "स्रोत: ChiniMandi, Indian Masterminds",
+        "दिनांक: 2026-12-11",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_c61d65ee29",
+    "category": "schemes",
+    "date": "2026-12-11",
+    "source": "News On AIR",
+    "title": {
+      "en": "Bihar: International Buddhist Conference begins in Vaishali",
+      "hi": "Bihar: International Buddhist Conference begins in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by News On AIR. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by News On AIR. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: News On AIR",
+        "Date: 2026-12-11",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: News On AIR",
+        "दिनांक: 2026-12-11",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_ced6837fe2",
+    "category": "schemes",
+    "date": "2026-12-11",
+    "source": "ThePrint",
+    "title": {
+      "en": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects",
+      "hi": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects"
+    },
+    "summary": {
+      "en": "Reported by ThePrint. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ThePrint. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ThePrint",
+        "Date: 2026-12-11",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: ThePrint",
         "दिनांक: 2026-12-11",
         "श्रेणी: SCHEMES"
       ]
@@ -593,6 +697,32 @@
       "hi": [
         "स्रोत: Business Today",
         "दिनांक: 2026-11-23",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_234da107b0",
+    "category": "bihar",
+    "date": "2026-11-22",
+    "source": "The Economic Times",
+    "title": {
+      "en": "JD(U) to celebrate 'Sushashan Divas'marking Nitish Kumar's governance achievements since 2005",
+      "hi": "JD(U) to celebrate 'Sushashan Divas'marking Nitish Kumar's governance achievements since 2005"
+    },
+    "summary": {
+      "en": "Reported by The Economic Times. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The Economic Times. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The Economic Times",
+        "Date: 2026-11-22",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: The Economic Times",
+        "दिनांक: 2026-11-22",
         "श्रेणी: BIHAR"
       ]
     }
@@ -936,6 +1066,32 @@
     }
   },
   {
+    "id": "ca_a830eb8e88",
+    "category": "bihar",
+    "date": "2026-09-12",
+    "source": "India Today",
+    "title": {
+      "en": "Prashant Kishor mocks JD(U) over plan to add Nitish Kumar to party name",
+      "hi": "Prashant Kishor mocks JD(U) over plan to add Nitish Kumar to party name"
+    },
+    "summary": {
+      "en": "Reported by India Today. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by India Today. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: India Today",
+        "Date: 2026-09-12",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: India Today",
+        "दिनांक: 2026-09-12",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
     "id": "ca_1543e05778",
     "category": "bihar",
     "date": "2026-08-24",
@@ -950,12 +1106,12 @@
     },
     "points": {
       "en": [
-        "Source: The Financial Express, ANI News",
+        "Source: The Financial Express, ANI News, The New Indian Express",
         "Date: 2026-08-24",
         "Category: BIHAR"
       ],
       "hi": [
-        "स्रोत: The Financial Express, ANI News",
+        "स्रोत: The Financial Express, ANI News, The New Indian Express",
         "दिनांक: 2026-08-24",
         "श्रेणी: BIHAR"
       ]
@@ -1040,27 +1196,27 @@
     }
   },
   {
-    "id": "ca_dcd0d5bae2",
+    "id": "ca_e277d218ca",
     "category": "bihar",
-    "date": "2026-07-24",
-    "source": "ETV Bharat",
+    "date": "2026-07-25",
+    "source": "The Hindu",
     "title": {
-      "en": "Cricketers Akash Deep, Mukesh Kumar Appointed DSP In Bihar, 19 Others Given Govt Jobs",
-      "hi": "Cricketers Akash Deep, Mukesh Kumar Appointed DSP In Bihar, 19 Others Given Govt Jobs"
+      "en": "Bihar government appoints cricketers Akash Deep and Mukesh Kumar as DSPs",
+      "hi": "Bihar government appoints cricketers Akash Deep and Mukesh Kumar as DSPs"
     },
     "summary": {
-      "en": "Reported by ETV Bharat. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by ETV Bharat. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by The Hindu. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The Hindu. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: ETV Bharat",
-        "Date: 2026-07-24",
+        "Source: The Hindu, ETV Bharat",
+        "Date: 2026-07-25",
         "Category: BIHAR"
       ],
       "hi": [
-        "स्रोत: ETV Bharat",
-        "दिनांक: 2026-07-24",
+        "स्रोत: The Hindu, ETV Bharat",
+        "दिनांक: 2026-07-25",
         "श्रेणी: BIHAR"
       ]
     }
