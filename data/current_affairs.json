@@ -1,26 +1,26 @@
 [
   {
-    "id": "ca_46046d41a3",
+    "id": "ca_0744c7de84",
     "category": "schemes",
-    "date": "2026-12-24",
-    "source": "DD News",
+    "date": "2026-12-25",
+    "source": "The New Indian Express",
     "title": {
-      "en": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali",
-      "hi": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali"
+      "en": "Vaishali triple murder case: Bihar police attach property of absconding suspects",
+      "hi": "Vaishali triple murder case: Bihar police attach property of absconding suspects"
     },
     "summary": {
-      "en": "Reported by DD News. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by DD News. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: DD News",
-        "Date: 2026-12-24",
+        "Source: The New Indian Express",
+        "Date: 2026-12-25",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: DD News",
-        "दिनांक: 2026-12-24",
+        "स्रोत: The New Indian Express",
+        "दिनांक: 2026-12-25",
         "श्रेणी: SCHEMES"
       ]
     }
@@ -46,6 +46,32 @@
       ],
       "hi": [
         "स्रोत: Education Times",
+        "दिनांक: 2026-12-24",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_46046d41a3",
+    "category": "schemes",
+    "date": "2026-12-24",
+    "source": "DD News",
+    "title": {
+      "en": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali",
+      "hi": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by DD News. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by DD News. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: DD News",
+        "Date: 2026-12-24",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: DD News",
         "दिनांक: 2026-12-24",
         "श्रेणी: SCHEMES"
       ]
@@ -130,52 +156,26 @@
     }
   },
   {
-    "id": "ca_45afe130b8",
-    "category": "schemes",
-    "date": "2026-12-23",
-    "source": "The New Indian Express",
-    "title": {
-      "en": "Vaishali triple murder: Bihar govt suspends SSP Shubhank Mishra",
-      "hi": "Vaishali triple murder: Bihar govt suspends SSP Shubhank Mishra"
-    },
-    "summary": {
-      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: The New Indian Express",
-        "Date: 2026-12-23",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: The New Indian Express",
-        "दिनांक: 2026-12-23",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
-    "id": "ca_5a1e38cde9",
+    "id": "ca_fdb95584d0",
     "category": "schemes",
     "date": "2026-12-22",
-    "source": "The New Indian Express",
+    "source": "APAC Media",
     "title": {
-      "en": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali",
-      "hi": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali"
+      "en": "Bihar Cabinet Clears Major Welfare, Infrastructure Push; 22,000 Anganwadi Recruitments Approved",
+      "hi": "Bihar Cabinet Clears Major Welfare, Infrastructure Push; 22,000 Anganwadi Recruitments Approved"
     },
     "summary": {
-      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+      "en": "Reported by APAC Media. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by APAC Media. Tap \"Read original source\" below for full coverage."
     },
     "points": {
       "en": [
-        "Source: The New Indian Express",
+        "Source: APAC Media",
         "Date: 2026-12-22",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: The New Indian Express",
+        "स्रोत: APAC Media",
         "दिनांक: 2026-12-22",
         "श्रेणी: SCHEMES"
       ]
@@ -202,6 +202,32 @@
       ],
       "hi": [
         "स्रोत: PropNewsTime",
+        "दिनांक: 2026-12-22",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_5a1e38cde9",
+    "category": "schemes",
+    "date": "2026-12-22",
+    "source": "The New Indian Express",
+    "title": {
+      "en": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali",
+      "hi": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The New Indian Express",
+        "Date: 2026-12-22",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: The New Indian Express",
         "दिनांक: 2026-12-22",
         "श्रेणी: SCHEMES"
       ]
@@ -248,12 +274,12 @@
     },
     "points": {
       "en": [
-        "Source: Livemint, Business Standard",
+        "Source: Livemint",
         "Date: 2026-12-21",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: Livemint, Business Standard",
+        "स्रोत: Livemint",
         "दिनांक: 2026-12-21",
         "श्रेणी: SCHEMES"
       ]
@@ -650,32 +676,6 @@
     }
   },
   {
-    "id": "ca_fc4e0f3846",
-    "category": "bihar",
-    "date": "2026-11-23",
-    "source": "The New Indian Express",
-    "title": {
-      "en": "Bihar plans ropeways at 20 tourist destinations, Patna-Sonepur Ganga link among major projects",
-      "hi": "Bihar plans ropeways at 20 tourist destinations, Patna-Sonepur Ganga link among major projects"
-    },
-    "summary": {
-      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: The New Indian Express",
-        "Date: 2026-11-23",
-        "Category: BIHAR"
-      ],
-      "hi": [
-        "स्रोत: The New Indian Express",
-        "दिनांक: 2026-11-23",
-        "श्रेणी: BIHAR"
-      ]
-    }
-  },
-  {
     "id": "ca_5293918438",
     "category": "bihar",
     "date": "2026-11-23",
@@ -696,6 +696,32 @@
       ],
       "hi": [
         "स्रोत: Business Today",
+        "दिनांक: 2026-11-23",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_fc4e0f3846",
+    "category": "bihar",
+    "date": "2026-11-23",
+    "source": "The New Indian Express",
+    "title": {
+      "en": "Bihar plans ropeways at 20 tourist destinations, Patna-Sonepur Ganga link among major projects",
+      "hi": "Bihar plans ropeways at 20 tourist destinations, Patna-Sonepur Ganga link among major projects"
+    },
+    "summary": {
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The New Indian Express",
+        "Date: 2026-11-23",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: The New Indian Express",
         "दिनांक: 2026-11-23",
         "श्रेणी: BIHAR"
       ]
@@ -775,6 +801,32 @@
       "hi": [
         "स्रोत: ANI News",
         "दिनांक: 2026-11-21",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_d9c2eb6a4b",
+    "category": "bihar",
+    "date": "2026-11-19",
+    "source": "GK Today",
+    "title": {
+      "en": "Bihar Transfers ₹2,500 Crore to Women Under Employment Scheme",
+      "hi": "Bihar Transfers ₹2,500 Crore to Women Under Employment Scheme"
+    },
+    "summary": {
+      "en": "Reported by GK Today. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by GK Today. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: GK Today",
+        "Date: 2026-11-19",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: GK Today",
+        "दिनांक: 2026-11-19",
         "श्रेणी: BIHAR"
       ]
     }
@@ -898,39 +950,13 @@
     },
     "points": {
       "en": [
-        "Source: India Today, Dynamite News",
+        "Source: India Today",
         "Date: 2026-10-26",
         "Category: BIHAR"
       ],
       "hi": [
-        "स्रोत: India Today, Dynamite News",
+        "स्रोत: India Today",
         "दिनांक: 2026-10-26",
-        "श्रेणी: BIHAR"
-      ]
-    }
-  },
-  {
-    "id": "ca_5da752e830",
-    "category": "bihar",
-    "date": "2026-10-25",
-    "source": "Bhaskar English",
-    "title": {
-      "en": "Bihar’s JDU, LJP seek seats in UP: If no NDA deal, who will they hurt by contesting alone?",
-      "hi": "Bihar’s JDU, LJP seek seats in UP: If no NDA deal, who will they hurt by contesting alone?"
-    },
-    "summary": {
-      "en": "Reported by Bhaskar English. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by Bhaskar English. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: Bhaskar English",
-        "Date: 2026-10-25",
-        "Category: BIHAR"
-      ],
-      "hi": [
-        "स्रोत: Bhaskar English",
-        "दिनांक: 2026-10-25",
         "श्रेणी: BIHAR"
       ]
     }
@@ -956,6 +982,32 @@
       ],
       "hi": [
         "स्रोत: Hindustan Times",
+        "दिनांक: 2026-10-25",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
+    "id": "ca_5da752e830",
+    "category": "bihar",
+    "date": "2026-10-25",
+    "source": "Bhaskar English",
+    "title": {
+      "en": "Bihar’s JDU, LJP seek seats in UP: If no NDA deal, who will they hurt by contesting alone?",
+      "hi": "Bihar’s JDU, LJP seek seats in UP: If no NDA deal, who will they hurt by contesting alone?"
+    },
+    "summary": {
+      "en": "Reported by Bhaskar English. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Bhaskar English. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Bhaskar English",
+        "Date: 2026-10-25",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: Bhaskar English",
         "दिनांक: 2026-10-25",
         "श्रेणी: BIHAR"
       ]
@@ -1170,6 +1222,32 @@
     }
   },
   {
+    "id": "ca_e089690859",
+    "category": "bihar",
+    "date": "2026-08-06",
+    "source": "ET TravelWorld",
+    "title": {
+      "en": "Bihar govt plans archaeological push to boost global tourism",
+      "hi": "Bihar govt plans archaeological push to boost global tourism"
+    },
+    "summary": {
+      "en": "Reported by ET TravelWorld. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ET TravelWorld. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ET TravelWorld",
+        "Date: 2026-08-06",
+        "Category: BIHAR"
+      ],
+      "hi": [
+        "स्रोत: ET TravelWorld",
+        "दिनांक: 2026-08-06",
+        "श्रेणी: BIHAR"
+      ]
+    }
+  },
+  {
     "id": "ca_b4a51a0533",
     "category": "bihar",
     "date": "2026-07-31",
@@ -1314,12 +1392,12 @@
     },
     "points": {
       "en": [
-        "Source: Drishti IAS, Vision IAS, PM India",
+        "Source: Drishti IAS, PM India",
         "Date: 2026-05-07",
         "Category: NATIONAL"
       ],
       "hi": [
-        "स्रोत: Drishti IAS, Vision IAS, PM India",
+        "स्रोत: Drishti IAS, PM India",
         "दिनांक: 2026-05-07",
         "श्रेणी: NATIONAL"
       ]
@@ -1477,6 +1555,32 @@
       "hi": [
         "स्रोत: Press Information Bureau",
         "दिनांक: 2026-01-07",
+        "श्रेणी: NATIONAL"
+      ]
+    }
+  },
+  {
+    "id": "ca_8dec4190a2",
+    "category": "national",
+    "date": "2025-12-30",
+    "source": "Press Information Bureau",
+    "title": {
+      "en": "Transforming India with AI",
+      "hi": "Transforming India with AI"
+    },
+    "summary": {
+      "en": "Reported by Press Information Bureau. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Press Information Bureau. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Press Information Bureau",
+        "Date: 2025-12-30",
+        "Category: NATIONAL"
+      ],
+      "hi": [
+        "स्रोत: Press Information Bureau",
+        "दिनांक: 2025-12-30",
         "श्रेणी: NATIONAL"
       ]
     }
