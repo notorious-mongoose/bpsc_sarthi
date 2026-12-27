@@ -1,5 +1,57 @@
 [
   {
+    "id": "ca_9d100ffbd9",
+    "category": "schemes",
+    "date": "2026-12-26",
+    "source": "Frontline Magazine",
+    "title": {
+      "en": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?",
+      "hi": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?"
+    },
+    "summary": {
+      "en": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Frontline Magazine",
+        "Date: 2026-12-26",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: Frontline Magazine",
+        "दिनांक: 2026-12-26",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_80b935b13e",
+    "category": "schemes",
+    "date": "2026-12-26",
+    "source": "ETV Bharat",
+    "title": {
+      "en": "Former Bihar MP Anand Mohan Surrenders On SC Orders In G Krishnaiah Murder Case",
+      "hi": "Former Bihar MP Anand Mohan Surrenders On SC Orders In G Krishnaiah Murder Case"
+    },
+    "summary": {
+      "en": "Reported by ETV Bharat. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ETV Bharat. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ETV Bharat",
+        "Date: 2026-12-26",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: ETV Bharat",
+        "दिनांक: 2026-12-26",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
     "id": "ca_0744c7de84",
     "category": "schemes",
     "date": "2026-12-25",
@@ -156,6 +208,32 @@
     }
   },
   {
+    "id": "ca_5a1e38cde9",
+    "category": "schemes",
+    "date": "2026-12-22",
+    "source": "The New Indian Express",
+    "title": {
+      "en": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali",
+      "hi": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The New Indian Express",
+        "Date: 2026-12-22",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: The New Indian Express",
+        "दिनांक: 2026-12-22",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
     "id": "ca_fdb95584d0",
     "category": "schemes",
     "date": "2026-12-22",
@@ -202,32 +280,6 @@
       ],
       "hi": [
         "स्रोत: PropNewsTime",
-        "दिनांक: 2026-12-22",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
-    "id": "ca_5a1e38cde9",
-    "category": "schemes",
-    "date": "2026-12-22",
-    "source": "The New Indian Express",
-    "title": {
-      "en": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali",
-      "hi": "Bihar to hold year-end Cabinet meeting at Buddha heritage complex in Vaishali"
-    },
-    "summary": {
-      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: The New Indian Express",
-        "Date: 2026-12-22",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: The New Indian Express",
         "दिनांक: 2026-12-22",
         "श्रेणी: SCHEMES"
       ]
@@ -1040,6 +1092,32 @@
     }
   },
   {
+    "id": "ca_dd197af2e5",
+    "category": "national",
+    "date": "2026-10-04",
+    "source": "Legal 500",
+    "title": {
+      "en": "India’s 2026 FDI Regulatory Overhaul: A Critical Legal Analysis Of FEMA (NDI) Amendments, And The SOP Framework",
+      "hi": "India’s 2026 FDI Regulatory Overhaul: A Critical Legal Analysis Of FEMA (NDI) Amendments, And The SOP Framework"
+    },
+    "summary": {
+      "en": "Reported by Legal 500. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Legal 500. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Legal 500",
+        "Date: 2026-10-04",
+        "Category: NATIONAL"
+      ],
+      "hi": [
+        "स्रोत: Legal 500",
+        "दिनांक: 2026-10-04",
+        "श्रेणी: NATIONAL"
+      ]
+    }
+  },
+  {
     "id": "ca_b8b4fd7018",
     "category": "national",
     "date": "2026-10-03",
@@ -1288,12 +1366,12 @@
     },
     "points": {
       "en": [
-        "Source: The Hindu, ETV Bharat",
+        "Source: The Hindu",
         "Date: 2026-07-25",
         "Category: BIHAR"
       ],
       "hi": [
-        "स्रोत: The Hindu, ETV Bharat",
+        "स्रोत: The Hindu",
         "दिनांक: 2026-07-25",
         "श्रेणी: BIHAR"
       ]
@@ -1392,12 +1470,12 @@
     },
     "points": {
       "en": [
-        "Source: Drishti IAS, PM India",
+        "Source: Drishti IAS, Vision IAS, PM India",
         "Date: 2026-05-07",
         "Category: NATIONAL"
       ],
       "hi": [
-        "स्रोत: Drishti IAS, PM India",
+        "स्रोत: Drishti IAS, Vision IAS, PM India",
         "दिनांक: 2026-05-07",
         "श्रेणी: NATIONAL"
       ]
