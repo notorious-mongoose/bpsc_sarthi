@@ -1,5 +1,109 @@
 [
   {
+    "id": "ca_ef9047a1ae",
+    "category": "schemes",
+    "date": "2026-12-28",
+    "source": "The Hindu",
+    "title": {
+      "en": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
+      "hi": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026"
+    },
+    "summary": {
+      "en": "Reported by The Hindu. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The Hindu. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The Hindu",
+        "Date: 2026-12-28",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: The Hindu",
+        "दिनांक: 2026-12-28",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_6d880089e3",
+    "category": "schemes",
+    "date": "2026-12-28",
+    "source": "The New Indian Express",
+    "title": {
+      "en": "Why is Bihar preparing for an aviation boom?",
+      "hi": "Why is Bihar preparing for an aviation boom?"
+    },
+    "summary": {
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The New Indian Express",
+        "Date: 2026-12-28",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: The New Indian Express",
+        "दिनांक: 2026-12-28",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_d003753162",
+    "category": "schemes",
+    "date": "2026-12-28",
+    "source": "Equitypandit",
+    "title": {
+      "en": "Bihar’s ₹4,447 Crore Highway Work to Start in 2027",
+      "hi": "Bihar’s ₹4,447 Crore Highway Work to Start in 2027"
+    },
+    "summary": {
+      "en": "Reported by Equitypandit. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Equitypandit. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Equitypandit, The Financial Express",
+        "Date: 2026-12-28",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: Equitypandit, The Financial Express",
+        "दिनांक: 2026-12-28",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_96ad1a563e",
+    "category": "national",
+    "date": "2026-12-28",
+    "source": "The Law Advice",
+    "title": {
+      "en": "Supreme Court's 2026 Recap: 10 New Judges Appointed, 5 Retired; Sanctioned Strength Proposed to Increase from 34 to 38",
+      "hi": "Supreme Court's 2026 Recap: 10 New Judges Appointed, 5 Retired; Sanctioned Strength Proposed to Increase from 34 to 38"
+    },
+    "summary": {
+      "en": "Reported by The Law Advice. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The Law Advice. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The Law Advice",
+        "Date: 2026-12-28",
+        "Category: NATIONAL"
+      ],
+      "hi": [
+        "स्रोत: The Law Advice",
+        "दिनांक: 2026-12-28",
+        "श्रेणी: NATIONAL"
+      ]
+    }
+  },
+  {
     "id": "ca_403065dcd4",
     "category": "schemes",
     "date": "2026-12-27",
@@ -52,32 +156,6 @@
     }
   },
   {
-    "id": "ca_46046d41a3",
-    "category": "schemes",
-    "date": "2026-12-26",
-    "source": "DD News",
-    "title": {
-      "en": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali",
-      "hi": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali"
-    },
-    "summary": {
-      "en": "Reported by DD News. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by DD News. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: DD News",
-        "Date: 2026-12-26",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: DD News",
-        "दिनांक: 2026-12-26",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
     "id": "ca_80b935b13e",
     "category": "schemes",
     "date": "2026-12-26",
@@ -98,6 +176,32 @@
       ],
       "hi": [
         "स्रोत: ETV Bharat",
+        "दिनांक: 2026-12-26",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_46046d41a3",
+    "category": "schemes",
+    "date": "2026-12-26",
+    "source": "DD News",
+    "title": {
+      "en": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali",
+      "hi": "Bihar CM inaugurates 3-day International Buddhist Conference in Vaishali"
+    },
+    "summary": {
+      "en": "Reported by DD News. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by DD News. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: DD News",
+        "Date: 2026-12-26",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: DD News",
         "दिनांक: 2026-12-26",
         "श्रेणी: SCHEMES"
       ]
@@ -352,12 +456,12 @@
     },
     "points": {
       "en": [
-        "Source: Livemint, Swarajya",
+        "Source: Livemint",
         "Date: 2026-12-21",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: Livemint, Swarajya",
+        "स्रोत: Livemint",
         "दिनांक: 2026-12-21",
         "श्रेणी: SCHEMES"
       ]
@@ -598,6 +702,32 @@
     }
   },
   {
+    "id": "ca_fd99b5e600",
+    "category": "schemes",
+    "date": "2026-12-13",
+    "source": "ET Government",
+    "title": {
+      "en": "RSS chief Mohan Bhagwat arrives in Bihar on four-day visit",
+      "hi": "RSS chief Mohan Bhagwat arrives in Bihar on four-day visit"
+    },
+    "summary": {
+      "en": "Reported by ET Government. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ET Government. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ET Government",
+        "Date: 2026-12-13",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: ET Government",
+        "दिनांक: 2026-12-13",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
     "id": "ca_25904f825b",
     "category": "schemes",
     "date": "2026-12-12",
@@ -638,12 +768,12 @@
     },
     "points": {
       "en": [
-        "Source: ChiniMandi, Indian Masterminds",
+        "Source: ChiniMandi",
         "Date: 2026-12-11",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: ChiniMandi, Indian Masterminds",
+        "स्रोत: ChiniMandi",
         "दिनांक: 2026-12-11",
         "श्रेणी: SCHEMES"
       ]
