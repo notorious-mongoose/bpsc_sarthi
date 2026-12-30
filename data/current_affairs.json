@@ -26,32 +26,6 @@
     }
   },
   {
-    "id": "ca_6d880089e3",
-    "category": "schemes",
-    "date": "2026-12-28",
-    "source": "The New Indian Express",
-    "title": {
-      "en": "Why is Bihar preparing for an aviation boom?",
-      "hi": "Why is Bihar preparing for an aviation boom?"
-    },
-    "summary": {
-      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: The New Indian Express",
-        "Date: 2026-12-28",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: The New Indian Express",
-        "दिनांक: 2026-12-28",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
     "id": "ca_d003753162",
     "category": "schemes",
     "date": "2026-12-28",
@@ -104,6 +78,32 @@
     }
   },
   {
+    "id": "ca_6d880089e3",
+    "category": "schemes",
+    "date": "2026-12-28",
+    "source": "The New Indian Express",
+    "title": {
+      "en": "Why is Bihar preparing for an aviation boom?",
+      "hi": "Why is Bihar preparing for an aviation boom?"
+    },
+    "summary": {
+      "en": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by The New Indian Express. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: The New Indian Express",
+        "Date: 2026-12-28",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: The New Indian Express",
+        "दिनांक: 2026-12-28",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
     "id": "ca_403065dcd4",
     "category": "schemes",
     "date": "2026-12-27",
@@ -130,32 +130,6 @@
     }
   },
   {
-    "id": "ca_9d100ffbd9",
-    "category": "schemes",
-    "date": "2026-12-26",
-    "source": "Frontline Magazine",
-    "title": {
-      "en": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?",
-      "hi": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?"
-    },
-    "summary": {
-      "en": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: Frontline Magazine",
-        "Date: 2026-12-26",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: Frontline Magazine",
-        "दिनांक: 2026-12-26",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
     "id": "ca_80b935b13e",
     "category": "schemes",
     "date": "2026-12-26",
@@ -176,6 +150,32 @@
       ],
       "hi": [
         "स्रोत: ETV Bharat",
+        "दिनांक: 2026-12-26",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_9d100ffbd9",
+    "category": "schemes",
+    "date": "2026-12-26",
+    "source": "Frontline Magazine",
+    "title": {
+      "en": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?",
+      "hi": "Bihar Politics: Can RJD and JD(U) Survive Without Their Leaders?"
+    },
+    "summary": {
+      "en": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Frontline Magazine. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Frontline Magazine",
+        "Date: 2026-12-26",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: Frontline Magazine",
         "दिनांक: 2026-12-26",
         "श्रेणी: SCHEMES"
       ]
@@ -638,12 +638,12 @@
     },
     "points": {
       "en": [
-        "Source: The Federal, The Week, The New Indian Express",
+        "Source: The Federal, The Week, The New Indian Express, NDTV",
         "Date: 2026-12-18",
         "Category: SCHEMES"
       ],
       "hi": [
-        "स्रोत: The Federal, The Week, The New Indian Express",
+        "स्रोत: The Federal, The Week, The New Indian Express, NDTV",
         "दिनांक: 2026-12-18",
         "श्रेणी: SCHEMES"
       ]
@@ -754,58 +754,6 @@
     }
   },
   {
-    "id": "ca_12466aa8ff",
-    "category": "schemes",
-    "date": "2026-12-11",
-    "source": "ChiniMandi",
-    "title": {
-      "en": "Bihar cabinet approves doubling of state assistance to sugarcane farmers to Rs 20 per quintal",
-      "hi": "Bihar cabinet approves doubling of state assistance to sugarcane farmers to Rs 20 per quintal"
-    },
-    "summary": {
-      "en": "Reported by ChiniMandi. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by ChiniMandi. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: ChiniMandi",
-        "Date: 2026-12-11",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: ChiniMandi",
-        "दिनांक: 2026-12-11",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
-    "id": "ca_ced6837fe2",
-    "category": "schemes",
-    "date": "2026-12-11",
-    "source": "ThePrint",
-    "title": {
-      "en": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects",
-      "hi": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects"
-    },
-    "summary": {
-      "en": "Reported by ThePrint. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by ThePrint. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: ThePrint",
-        "Date: 2026-12-11",
-        "Category: SCHEMES"
-      ],
-      "hi": [
-        "स्रोत: ThePrint",
-        "दिनांक: 2026-12-11",
-        "श्रेणी: SCHEMES"
-      ]
-    }
-  },
-  {
     "id": "ca_c61d65ee29",
     "category": "schemes",
     "date": "2026-12-11",
@@ -852,6 +800,58 @@
       ],
       "hi": [
         "स्रोत: Hindustan Times",
+        "दिनांक: 2026-12-11",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_1f7f6953b5",
+    "category": "schemes",
+    "date": "2026-12-11",
+    "source": "Indian Masterminds",
+    "title": {
+      "en": "Bihar Cabinet Approves 50 Proposals, Clears Industrial Projects, Road Infrastructure and Sugarcane Aid",
+      "hi": "Bihar Cabinet Approves 50 Proposals, Clears Industrial Projects, Road Infrastructure and Sugarcane Aid"
+    },
+    "summary": {
+      "en": "Reported by Indian Masterminds. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by Indian Masterminds. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: Indian Masterminds, ChiniMandi",
+        "Date: 2026-12-11",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: Indian Masterminds, ChiniMandi",
+        "दिनांक: 2026-12-11",
+        "श्रेणी: SCHEMES"
+      ]
+    }
+  },
+  {
+    "id": "ca_ced6837fe2",
+    "category": "schemes",
+    "date": "2026-12-11",
+    "source": "ThePrint",
+    "title": {
+      "en": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects",
+      "hi": "Bihar govt to take Rs 4,184 crore loan from ADB for road connectivity projects"
+    },
+    "summary": {
+      "en": "Reported by ThePrint. Tap \"Read original source\" below for full coverage.",
+      "hi": "Reported by ThePrint. Tap \"Read original source\" below for full coverage."
+    },
+    "points": {
+      "en": [
+        "Source: ThePrint",
+        "Date: 2026-12-11",
+        "Category: SCHEMES"
+      ],
+      "hi": [
+        "स्रोत: ThePrint",
         "दिनांक: 2026-12-11",
         "श्रेणी: SCHEMES"
       ]
@@ -1841,32 +1841,6 @@
       "hi": [
         "स्रोत: Press Information Bureau",
         "दिनांक: 2026-01-07",
-        "श्रेणी: NATIONAL"
-      ]
-    }
-  },
-  {
-    "id": "ca_8dec4190a2",
-    "category": "national",
-    "date": "2025-12-30",
-    "source": "Press Information Bureau",
-    "title": {
-      "en": "Transforming India with AI",
-      "hi": "Transforming India with AI"
-    },
-    "summary": {
-      "en": "Reported by Press Information Bureau. Tap \"Read original source\" below for full coverage.",
-      "hi": "Reported by Press Information Bureau. Tap \"Read original source\" below for full coverage."
-    },
-    "points": {
-      "en": [
-        "Source: Press Information Bureau",
-        "Date: 2025-12-30",
-        "Category: NATIONAL"
-      ],
-      "hi": [
-        "स्रोत: Press Information Bureau",
-        "दिनांक: 2025-12-30",
         "श्रेणी: NATIONAL"
       ]
     }
